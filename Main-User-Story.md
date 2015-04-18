@@ -1,4 +1,4 @@
-## Actors
+Actors:
 1. Customer  
 2. Database Administrator  
 3. Receptionist  

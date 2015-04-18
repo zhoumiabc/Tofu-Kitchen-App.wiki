@@ -1,2 +1,6 @@
-Welcome to the Tofu-Kitchen-App wiki!
-
+## Actors
+Customer
+Database Administrator
+Receptionist
+Chef
+Delivery Person
